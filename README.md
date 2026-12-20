@@ -1,50 +1,15 @@
-# Programas-en-c-++
-Subire todo mi recorrido que hare en este semestre en la universidad, de lo que aprendi en clases de programacion.
-
-# Programas básicos en C++
-
-Este repositorio contiene algunos de los primeros programas que realicé en mis clases de programación en la universidad.  
-Cada uno está escrito en **C++** y tiene como objetivo practicar conceptos fundamentales.
-
----
-
-## 1. Hola Mundo
-Este programa imprime en pantalla el mensaje **"Hola Mundo"**.  
-Sirve como introducción al lenguaje y para comprobar que el entorno de desarrollo funciona correctamente.
-
----
-
-## 2. Cálculo Matemático
-El programa solicita un número al usuario y realiza operaciones básicas con él:  
-- Suma  
-- Resta  
-- Multiplicación  
-- División  
-
-Es útil para practicar la entrada de datos y las operaciones aritméticas.
-
----
-
-## 3. Número Par o Impar
-Este programa determina si el número ingresado por el usuario es **par** o **impar**.  
-Introduce el uso de estructuras condicionales (`if` / `else`) y el operador módulo (`%`).
-
----
-
-## 4. Área de un Triángulo
-El programa pide la **base** y la **altura** de un triángulo y calcula su área con la fórmula:
-
-b*a/2
-
-Este ejercicio combina entrada de datos, operaciones matemáticas y salida de resultados.
-
----
-
-## Conclusión
-Estos programas representan los primeros pasos en C++:  
-- Aprender a mostrar mensajes en pantalla.  
-- Realizar cálculos básicos.  
-- Usar condiciones para tomar decisiones.  
-- Aplicar fórmulas matemáticas simples.  
-
-Son la base para avanzar hacia proyectos más complejos.
+cpp-100-bugsColección de 100 ejercicios prácticos de C++ moderno (C++20/C++23) numerados del 001 al 100, diseñados para aprender desde los fundamentos hasta Programación Orientada a Objetos (POO) y características avanzadas mediante depuración y corrección de errores.Cada programa contiene entre 1 y 3 errores intencionales (compilación, lógica, gestión de memoria, undefined behavior o diseño) junto con comentarios guía y pistas breves para resolverlos de forma autónoma.Como funcionaSelecciona un ejercicio en orden secuencial (001 -> 100).Lee el encabezado comentado dentro del archivo .cpp (objetivo, salida esperada, tipo de bug y pista).Compila el archivo en Linux con los flags estrictos y sanitizers recomendados.Corrige los errores hasta que compile sin advertencias y produzca el comportamiento esperado.Consulta el archivo correspondiente en soluciones/ solo después de resolverlo para comparar enfoques y entender la causa raíz del problema.Requisitos y compilación (Linux)RequisitosGCC (g++ >= 11) o Clang (clang++ >= 13) con soporte para C++20/C++23.libasan y libubsan (incluidos habitualmente con GCC/Clang en distribuciones Linux).Comando de compilación recomendadog++ -std=c++20 -Wall -Wextra -Wpedantic -fsanitize=address,undefined ejercicio.cpp -o ejercicio
+./ejercicio
+Nota: Para ejercicios con errores de lógica o undefined behavior sutiles, AddressSanitizer y UndefinedBehaviorSanitizer te ayudarán a detectar accesos fuera de límites, fugas de memoria, use-after-free y desbordamientos en tiempo de ejecución.Estructura del repositoriocpp-100-bugs/
+├── 01_fundamentos/          # 001–015
+├── 02_funciones/            # 016–030
+├── 03_contenedores_stl/     # 031–045
+├── 04_punteros_y_memoria/   # 046–060
+├── 05_structs_y_poo_basica/ # 061–075
+├── 06_poo_avanzada/         # 076–088
+├── 07_cpp_moderno/          # 089–100
+├── soluciones/              # Código corregido y explicaciones
+└── README.md
+Mapa de progresiónBloqueRangoTemas principalesEstado01. Fundamentos001–015E/S, tipos de datos, desbordamiento, precedencia, condicionales, bucles[ ] 0/1502. Funciones016–030Sobrecarga, paso por valor/referencia, recursión, alcance[ ] 0/1503. Contenedores y STL031–045Arreglos, std::string, std::vector, iteradores, invalidación, algoritmos[ ] 0/1504. Punteros y Memoria046–060Punteros, referencias, aritmética, new/delete, fugas, dangling, UB[ ] 0/1505. Structs y POO Inicial061–075struct, enum class, encapsulación, constructores, const, explicit, mutable[ ] 0/1506. POO Avanzada076–088Herencia, polimorfismo, destructores virtuales, RAII, Rule of 3/5/0, move semantics[ ] 0/1307. C++ Moderno089–100Smart pointers, plantillas, concepts, lambdas, excepciones, concurrencia básica[ ] 0/12Registro de progresoMarca cada bloque conforme lo completes ([ ] -> [x]):[ ] 001–015: Fundamentos[ ] 016–030: Funciones y alcance[ ] 031–045: Arreglos, std::string y std::vector[ ] 046–060: Punteros, referencias y memoria dinámica[ ] 061–075: Estructuras y POO inicial[ ] 076–088: POO avanzada y RAII[ ] 089–100: C++ moderno y concurrenciaUso rápidogit clone https://github.com/TU-USUARIO/cpp-100-bugs.git
+cd cpp-100-bugs
+Reemplaza TU-USUARIO por tu usuario de GitHub.LicenciaProyecto de uso libre con fines educativos y de práctica personal.
