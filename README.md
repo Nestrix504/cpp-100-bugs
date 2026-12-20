@@ -97,4 +97,4 @@ Reemplaza `TU-USUARIO` por tu usuario de GitHub.
 
 ## Licencia
 
-Proyecto de uso libre con fines educativos y de práctica personal.
+Proyecto de uso libre con fines educativos y de práctica personal. (Aun en desarrollo.)
