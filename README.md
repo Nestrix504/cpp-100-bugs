@@ -87,7 +87,7 @@ Marca cada bloque conforme lo completes (`[ ]` -> `[x]`):
 ## Uso rápido
 
 ```bash
-git clone [https://github.com/TU-USUARIO/cpp-100-bugs.git](https://github.com/TU-USUARIO/cpp-100-bugs.git)
+git clone https://github.com/Nestrix504/cpp-100-bugs.git
 cd cpp-100-bugs
 ```
 
