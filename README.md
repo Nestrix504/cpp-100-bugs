@@ -90,9 +90,6 @@ Marca cada bloque conforme lo completes (`[ ]` -> `[x]`):
 git clone https://github.com/Nestrix504/cpp-100-bugs.git
 cd cpp-100-bugs
 ```
-
-Reemplaza `TU-USUARIO` por tu usuario de GitHub.
-
 ---
 
 ## Licencia
